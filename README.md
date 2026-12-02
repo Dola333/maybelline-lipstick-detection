@@ -9,7 +9,7 @@ Object detection model that detects Maybelline lipstick products in photos.
 - Results: mAP50 about 0.51 on a small validation set
 
 ## Results
-![results](results.png)
+![results](/content/runs/detect/train/results.png)
 ![confusion matrix](confusion_matrix.png)
 ![prediction](prediction.jpg)
 
