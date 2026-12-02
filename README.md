@@ -11,7 +11,7 @@ Object detection model that detects Maybelline lipstick products in photos.
 ## Results
 ![results](/content/runs/detect/train/results.png)
 ![confusion matrix](/content/runs/detect/train/confusion_matrix.png)
-![prediction](prediction.jpg)
+![prediction](/content/runs/detect/predict/test1.jpg)
 
 ## What I learned
 - Small datasets give noisy metrics
